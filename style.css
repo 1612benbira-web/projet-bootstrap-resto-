@@ -1,0 +1,93 @@
+.redressed {
+    font-family: "redressed", cursive;
+}
+.merriweather {
+    font-family: "merriweather", serif;
+}
+.cc-navbar {
+    background-color: transparent;
+    font-family: Merriweather , serif ;
+    box-shadow: 1px 1px 3px rgba(255, 255, 255, 0.54);
+    
+}
+.cc-navbar .nav-link {
+    border-bottom: 1px solid transparent;
+    transition: padding-bottom 0.4s ease-in-out, border-color 0.3s ease;
+}
+.cc-navbar .nav-link:hover {
+    padding-bottom: 20px;
+    border-bottom-color: var(--bs-teal);
+}
+.banner, .order-form {
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(images/image1.jpg) center center fixed no-repeat;
+    background-size: cover;
+    height: 800px;
+
+}
+.order-form {
+    height: 600px;
+}
+.banner .banner-desc {
+    font-size: 48px;
+    font-weight: 400;
+    color: #fff;
+}
+.cc-menu {
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(images/Cosy.jpg) center center fixed no-repeat;
+    background-size: cover;
+    height: 1200px;
+}
+.btn-order {
+    color:var(--bs-teal) ;
+    border-color:var(--bs-teal) ;
+    transition:0.5s ;
+}
+.btn-order:hover,
+.btn-order:active {
+    color: #fff;
+    background-color:var(--bs-teal) ;
+}
+.row img {
+    height: 300px;
+    width: 90%;
+}
+.card1 .img {
+    height: 180px;
+    width: 100%;
+}
+.papa{
+    min-height: 500px;
+    padding: 50px 0;
+}
+.footer{
+    background:#fff;
+    padding:60px 0 20px;
+}
+
+.footer h4{
+    font-family:"Redressed", cursive;
+    font-size:30px;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.footer .nav-link{
+    color:#6c757d;
+    text-decoration:none;
+    padding:5px 0;
+    transition:.3s;
+}
+
+.footer .nav-link:hover{
+    color:var(--bs-teal);
+    padding-left:8px;
+}
+
+.footer hr{
+    margin:30px 0;
+}
+
+.footer p{
+    color:#6c757d;
+    font-size:18px;
+}
